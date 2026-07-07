@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonidos de la Ciudad - Festival de Música</title>
+    <link rel="icon" href="img/Favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        
+        <nav>
+                 <div class="logo">
+                    <img src="/img/iconosonido.jpg" alt="icono de sonido"
+                        width="60">
+
+                    <h4>
+                        <span class="textoDelIcono">NUESTRA CIUDAD</span> <br>
+                        <span class="textoDelIcono">NUESTRO SONIDO</span>
+                    </h4>
+                </div>            
+                <ul class="nav-links">
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="artistas.html">Artistas</a></li>
+                <li><a href="cronograma.html">Cronograma</a></li>
+                <li><a href="entradas.html">Entradas</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main id="inicio">
+         
+        <section class="hero-estadio">
+            <img src="/img/estadioUnico.jpg" alt="Estadio Madre de Ciudades, sede de Sonidos de la Ciudad" class="hero-estadio-img">
+
+            <aside class="hero-contenido">
+                <h1>SONIDOS</h1>
+                <h2>DE LA CIUDAD</h2>
+                <h4>SANTIAGO DEL ESTERO ▪ 24, 24 y 26 de Julio</h4>
+                <p>
+                    Un festival que celebra nuestra música, nuestra cultura y nuestra identidad.
+                    <br><br>
+                    <strong>Chaqueño Palavesino • Nestor Garnica • Rally Barrionuevo</strong> encabezan tres jornadas inolvidables.
+                </p>
+
+                <!-- Reproductor de música -->
+                <div class="audio-toggle">
+                    <img id="iconoSonido" src="/img/iconosonido.jpg" alt="Reproducir sonido ambiente del festival" width="55" onclick="toggleMusic()">
+                    <span>Escuchá el festival</span>
+                </div>
+                <audio id="musica" loop>
+                    <source src="/audio/dl.mp3" type="audio/mpeg">
+                </audio>
+            </aside>
+        </section>
+
+    
+        <section class="days-section">
+            <h2 class="section-title">Explora por Día</h2>
+            <div class="days-grid">
+                
+                <!-- Contenedor Día 1 -->
+                <a href="dia1.html">
+                <article class="day-card">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.TSH1aRW6bdtKdSMymfD-WgHaEK?cb=thfc1falcon4&w=1200&h=675&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Público día viernes">
+                    <div class="day-card-content">
+                        <h3>DÍA 1 - Viernes 24 de Julio</h3>
+                    </div>
+                </article>
+                </a>
+
+                <!-- Contenedor Día 2 -->
+                 <a href="dia2.html"> 
+                <article class="day-card">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.n9j3pCBDfwt4zyxHZ0B0eAHaE8?cb=thfc1falcon4&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Escenario día sábado">
+                    <div class="day-card-content">
+                        <h3>DÍA 2 - Sabado 25 de Julio</h3>
+                    </div>
+                </article>
+                </a>
+
+                <!-- Contenedor Día 3 -->
+                <a href="/dia3.html">
+                <article class="day-card">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.L0HVQ10QIqDmR1wbGG2dvQHaEM?cb=thfc1falcon4&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Luces día domingo">
+                    <div class="day-card-content">
+                        <h3>DÍA 3 - Domingo 26 de Julio</h3>
+                    </div>
+                </article>
+                </a>
+            </div>
+        </section>
+
+        <!-- Iframe  -->
+        <section style="text-align:center; margin: 40px 0;">
+            <h2 class="section-title">Playlist Oficial del Festival</h2>
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX10zKzsJ2jva?utm_source=generator&theme=0" width="100%" height="152" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </section>
+    </main>
+
+    <footer>
+    <div class="footer-socials">
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://open.spotify.com" target="_blank" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+    </div>
+    <p>&copy; 2026 Festival Sonidos de la Ciudad | ITSE Programación III.</p>
+    <p><i class="fa-solid fa-envelope"></i> Contacto de Prensa: <a href="mailto:prensa@sonidosdelaciudad.com" style="color: var(--naranja-brillante);">prensa@sonidosdelaciudad.com</a></p>
+    </footer>
+
+    <script src="js/audio.js"></script>
+</body>
+</html>

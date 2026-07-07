@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Entradas - Sonidos de la Ciudad</title>
+    <link rel="icon" href="img/Favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        
+        <nav>
+                 <div class="logo">
+                    <img src="/img/iconosonido.jpg" alt="icono de sonido"
+                        width="60">
+
+                    <h4>
+                        <span class="textoDelIcono">NUESTRA CIUDAD</span> <br>
+                        <span class="textoDelIcono">NUESTRO SONIDO</span>
+                    </h4>
+                </div>            
+                <ul class="nav-links">
+                <li><a href="inicio.html">Inicio</a></li>
+                <li><a href="artistas.html">Artistas</a></li>
+                <li><a href="cronograma.html">Cronograma</a></li>
+                <li><a href="entradas.html">Entradas</a></li>
+                <li><a href="ubicacion.html">Ubicación</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>       
+
+    <main>
+        <h1 class="section-title">Tipos de Entradas y Precios</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Tipo de Entrada</th>
+                    <th>Accesos Incluidos</th>
+                    <th>Precio (ARS)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Pase Diario General</strong></td>
+                    <td>Acceso a los 5 escenarios por 1 día seleccionado.</td>
+                    <td>$45.000</td>
+                </tr>
+                <tr>
+                    <td><strong>Abono 3 Días (General)</strong></td>
+                    <td>Acceso completo a las 3 jornadas del festival.</td>
+                    <td>$110.000</td>
+                </tr>
+                <tr>
+                    <td><strong>Pase VIP Experiencia (Por día)</strong></td>
+                    <td>Plataforma elevada, baños premium y sector gastronómico exclusivo.</td>
+                    <td>$90.000</td>
+                </tr>
+                <tr>
+                    <td><strong>Abono VIP Total</strong></td>
+                    <td>Acceso VIP total para los 3 días + Merchandising oficial.</td>
+                    <td>$220.000</td>
+                </tr>
+            </tbody>
+        </table>
+
+    
+
+        <!-- SECCIÓN DE COMPRA DE ENTRADAS  -->
+        <section class="compra-entradas-section" id="compra">
+            <h2 class="section-title">Comprá tu Entrada Online (Pago Simulado)</h2>
+            <p class="section-subtitle">Completá tus datos, elegí tu evento y confirmá el pago. Todos los campos se validan en tiempo real.</p>
+
+            <form id="formularioCompra" novalidate>
+                <div class="compra-grid">
+
+                    <!-- DATOS DEL COMPRADOR -->
+                    <div class="compra-bloque">
+                        <h3>Datos del Comprador</h3>
+
+                        <div class="campo-grupo">
+                            <label for="nombreComprador">Nombre completo</label>
+                            <input type="text" id="nombreComprador" name="nombreComprador" placeholder="Ej. Ana Gómez" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="emailComprador">Correo electrónico</label>
+                            <input type="email" id="emailComprador" name="emailComprador" placeholder="ejemplo@correo.com" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="telefonoComprador">Número de teléfono (10 dígitos)</label>
+                            <input type="tel" id="telefonoComprador" name="telefonoComprador" placeholder="3854123456" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="fechaNacimiento">Fecha de nacimiento (dd/mm/aaaa)</label>
+                            <input type="text" id="fechaNacimiento" name="fechaNacimiento" placeholder="15/08/2000" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="paisResidencia">País de residencia</label>
+                            <select id="paisResidencia" name="paisResidencia" required>
+                                <option value="">Cargando países...</option>
+                            </select>
+                            <span class="mensaje-error"></span>
+                        </div>
+                    </div>
+
+                    <!-- DATOS DEL EVENTO -->
+                    <div class="compra-bloque">
+                        <h3>Datos del Evento</h3>
+
+                        <div class="campo-grupo">
+                            <label for="eventoSelect">Seleccioná el evento</label>
+                            <select id="eventoSelect" name="eventoSelect" required>
+                                <option value="">Elegí un evento del festival</option>
+                            </select>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="evento-detalle">
+                            <div class="campo-grupo">
+                                <label for="descripcionEvento">Descripción del evento</label>
+                                <input type="text" id="descripcionEvento" readonly placeholder="Se completa al elegir un evento">
+                            </div>
+                            <div class="campo-grupo">
+                                <label for="fechaEvento">Fecha del evento</label>
+                                <input type="text" id="fechaEvento" readonly>
+                            </div>
+                            <div class="campo-grupo">
+                                <label for="ubicacionEvento">Ubicación del evento</label>
+                                <input type="text" id="ubicacionEvento" readonly>
+                            </div>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="tipoEntrada">Tipo de entrada</label>
+                            <select id="tipoEntrada" name="tipoEntrada" required>
+                                <option value="">Seleccionar</option>
+                                <option value="General">General</option>
+                                <option value="VIP">VIP</option>
+                                <option value="Palco">Palco</option>
+                            </select>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="cantidadEntradas">Cantidad de entradas (máx. 6)</label>
+                            <input type="number" id="cantidadEntradas" name="cantidadEntradas" min="1" max="6" placeholder="1" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div id="resumenCompra" class="resumen-compra">
+                            <p>Completá el evento, el tipo y la cantidad de entradas para ver el resumen.</p>
+                        </div>
+
+                        <div id="contadorRegresivo" class="contador-regresivo"></div>
+                    </div>
+
+                    <!-- DATOS DE PAGO -->
+                    <div class="compra-bloque">
+                        <h3>Datos de Pago (simulado)</h3>
+
+                        <div class="campo-grupo">
+                            <label for="numeroTarjeta">Número de tarjeta (16 dígitos)</label>
+                            <input type="text" id="numeroTarjeta" name="numeroTarjeta" placeholder="4111 1111 1111 1111" maxlength="19" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <!-- Detección automática de marca de tarjeta  -->
+                        <div id="tarjetaPreview" class="tarjeta-preview">
+                            <i class="fa-brands fa-cc-visa" data-marca="visa" style="color:#1a1f71;"></i>
+                            <i class="fa-brands fa-cc-mastercard" data-marca="mastercard" style="color:#eb001b;"></i>
+                            <i class="fa-brands fa-cc-amex" data-marca="amex" style="color:#2e77bc;"></i>
+                            <span></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="vencimientoTarjeta">Fecha de vencimiento (MM/AA)</label>
+                            <input type="text" id="vencimientoTarjeta" name="vencimientoTarjeta" placeholder="12/28" maxlength="5" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="cvvTarjeta">CVV</label>
+                            <input type="text" id="cvvTarjeta" name="cvvTarjeta" placeholder="123" maxlength="4" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="nombreTarjeta">Nombre en la tarjeta</label>
+                            <input type="text" id="nombreTarjeta" name="nombreTarjeta" placeholder="Tal como figura en la tarjeta" required>
+                            <span class="mensaje-error"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <p id="mensajeEstadoFormulario" class="mensaje-estado-formulario">Completá el formulario para habilitar la compra.</p>
+
+                <button type="submit" id="botonConfirmarCompra" disabled>Confirmar Compra</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+    <div class="footer-socials">
+        <a href="https://www.instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://open.spotify.com" target="_blank" aria-label="Spotify"><i class="fa-brands fa-spotify"></i></a>
+    </div>
+    <p>&copy; 2026 Festival Sonidos de la Ciudad | ITSE Programación III.</p>
+    <p><i class="fa-solid fa-envelope"></i> Contacto de Prensa: <a href="mailto:prensa@sonidosdelaciudad.com" style="color: var(--naranja-brillante);">prensa@sonidosdelaciudad.com</a></p>
+    </footer>
+
+    <script src="js/compra.js"></script>
+</body>
+</html>

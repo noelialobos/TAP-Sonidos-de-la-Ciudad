@@ -5,11 +5,11 @@ document.addEventListener("DOMContentLoaded", function () {
     /*  Datos de eventis */
     const eventosFestival = [
         {
-            evento: "Viernes 13 - Urban & Rock Alternativo",
-            fecha: "2026-03-13",
+            evento: "Viernes 24 - Folklore % Urbano",
+            fecha: "2026-07-24",
             lugar: "Escenario Principal, Parque de la Ciudad",
             ciudad: "Santiago del Estero",
-            horario: "18:00",
+            horario: "",
             artista: "Wos",
             genero: "Urban / Rap",
             precio: 45000,

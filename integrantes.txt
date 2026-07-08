@@ -1,8 +1,7 @@
-INTEGRANTES DEL GRUPO - TAP3 Programación III 2026
-Sonidos de la Ciudad
+INTEGRANTES DEL GRUPO - Programación III 2026 - Sonidos de la Ciudad
 
-(Completar con nombre y apellido de cada integrante)
-1. ______________________ (Líder del grupo)
-2. ______________________
-3. ______________________
-4. ______________________
+1. Lobos Noelia (Líder del grupo)
+2. Barros De Oliveira Fabio
+3. Toledo Javier
+4. Yanucci Micaela
+5. Castillo Bianca
